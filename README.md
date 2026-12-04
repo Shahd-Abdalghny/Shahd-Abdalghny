@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm Shahd Abdalghany</h1>
+<h1 align="center">Hi 👋, I'm Shahd Abdelghany</h1>
 # 💫 About Me:
 
-I'm Shahd Abdelghny, a Computer Science enthusiast at the Faculty of Computers and Information, South Valley University, passionate about software development and emerging AI technologies.
+I'm Shahd Abdelghany, a Computer Science enthusiast at the Faculty of Computers and Information, South Valley University, passionate about software development and emerging AI technologies.
 
 I started my journey in Front-End development, building responsive and interactive web applications using React. Over time, I expanded my knowledge to Back-End development with .NET, aiming to build complete and scalable applications.
 
