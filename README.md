@@ -1,6 +1,15 @@
 <h1 align="center">Hi 👋, I'm Shahd Abdalghany</h1>
 # 💫 About Me:
-My name is Shahd Abdelghny, a third-year Computer Science student at the Faculty of Computers and Information, South Valley University. I have strong passion for web development. I'm particularly interested in everything related to the web — from UI/UX design to Front-End, Back-End, and even Web Security.<br><br>I started my journey by focusing on Front-End development and building responsive websites using React. Along the way, I also volunteered as a mentor for junior students in web development, which allowed me to grow technically while supporting others.<br><br>Currently, I’m working on becoming a Full Stack Web Developer, with the long-term goal of mastering all aspects of web development and creating complete, secure, and engaging web applications.
+
+I'm Shahd Abdelghny, a Computer Science enthusiast at the Faculty of Computers and Information, South Valley University, passionate about software development and emerging AI technologies.
+
+I started my journey in Front-End development, building responsive and interactive web applications using React. Over time, I expanded my knowledge to Back-End development with .NET, aiming to build complete and scalable applications.
+
+Currently, I'm exploring Generative AI and Agentic AI, learning how to build intelligent applications using LLMs, AI Agents, RAG systems, and modern AI frameworks.
+
+Alongside my technical journey, I have volunteered as a Web Development mentor, helping junior students learn and grow their programming skills.
+
+I'm passionate about continuous learning, problem-solving, and building practical solutions that combine software engineering with AI.
 
 
 ## 🌐 Socials:
